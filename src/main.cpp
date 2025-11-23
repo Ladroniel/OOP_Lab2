@@ -1,5 +1,5 @@
 #include <iostream>
-#include "Binary/Binary.h"
+#include "Binary.h"
 
 int main() {
     Binary a("1011");
